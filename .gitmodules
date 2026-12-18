@@ -1,0 +1,15 @@
+[submodule "refs/linux"]
+	path = refs/linux
+	url = https://github.com/torvalds/linux.git
+[submodule "refs/explorerexedecompiled"]
+	path = refs/explorerexedecompiled
+	url = https://github.com/candlestixxx/explorerexedecompiled.git
+[submodule "layers/btk"]
+	path = layers/btk
+	url = https://github.com/robertpelloni/btk.git
+[submodule "layers/blang"]
+	path = layers/blang
+	url = https://github.com/robertpelloni/blang.git
+[submodule "layers/bobwm"]
+	path = layers/bobwm
+	url = https://github.com/robertpelloni/bobwm.git
