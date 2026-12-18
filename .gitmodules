@@ -13,3 +13,48 @@
 [submodule "layers/bobwm"]
 	path = layers/bobwm
 	url = https://github.com/robertpelloni/bobwm.git
+[submodule "refs/reactos"]
+	path = refs/reactos
+	url = https://github.com/reactos/reactos.git
+[submodule "refs/wayland"]
+	path = refs/wayland
+	url = https://gitlab.freedesktop.org/wayland/wayland.git
+[submodule "refs/haiku"]
+	path = refs/haiku
+	url = https://github.com/haiku/haiku.git
+[submodule "refs/freebsd"]
+	path = refs/freebsd
+	url = https://github.com/freebsd/freebsd-src.git
+[submodule "refs/netbsd"]
+	path = refs/netbsd
+	url = https://github.com/NetBSD/src.git
+[submodule "refs/illumos"]
+	path = refs/illumos
+	url = https://github.com/illumos/illumos-gate.git
+[submodule "refs/plan9"]
+	path = refs/plan9
+	url = https://github.com/plan9foundation/plan9.git
+[submodule "refs/9front"]
+	path = refs/9front
+	url = https://git.9front.org/plan9front/plan9front
+[submodule "refs/minix"]
+	path = refs/minix
+	url = https://github.com/minix3/minix.git
+[submodule "refs/serenityos"]
+	path = refs/serenityos
+	url = https://github.com/SerenityOS/serenity.git
+[submodule "refs/sel4"]
+	path = refs/sel4
+	url = https://github.com/seL4/seL4.git
+[submodule "refs/qubes-core-admin"]
+	path = refs/qubes-core-admin
+	url = https://github.com/QubesOS/qubes-core-admin.git
+[submodule "refs/genode"]
+	path = refs/genode
+	url = https://github.com/genodelabs/genode.git
+[submodule "refs/redox"]
+	path = refs/redox
+	url = https://github.com/redox-os/redox.git
+[submodule "refs/openbsd"]
+	path = refs/openbsd
+	url = https://github.com/openbsd/src.git
