@@ -40,3 +40,45 @@ work, built strictly on the layers below it.
    btk builder prompt: verified facts distinct from claims, tests asserting
    real behaviour, upstream licences load-bearing, commit and push when
    automated checks pass, stop and report on any failure.
+
+---
+
+## Build instructions — added Dec 18, 2026 (documentation only; no build run)
+## Toolchain
+There is no single bobos build: each reference keeps its own toolchain
+(Linux: GNU make + GCC/Clang; seL4: CMake + Ninja + its Python deps;
+the BSDs: their in-tree build systems; SerenityOS: its CMake/Ladybird-era
+toolchain scripts; ReactOS: its RosBE/CMake flow). The layers are built
+with their own instructions (blang, then btk, then bobwm).
+
+## Build order
+1. Layers first, in dependency order: `layers/blang`, `layers/btk`,
+   `layers/bobwm` — each by its own BUILDER-PROMPT build instructions.
+2. Reference OS projects one at a time, in a VM, never on the host:
+   start with the small/verifiable ones (seL4 test suite, Redox,
+   SerenityOS) before the monoliths (Linux kernel, FreeBSD/NetBSD world,
+   ReactOS).
+3. The combined OS work (bobwm as shell, btk as toolkit, blang as systems
+   language) is designed against the references; it does not begin by
+   forking any of them.
+
+## Entry points
+Linux: `make defconfig && make -j$(nproc)` in a VM. seL4: its
+`init-build.sh`/CMake flow + `ninja`. Each other reference: its own
+documented in-tree entry, used as-is.
+
+## Verification a builder runs first
+1. Pin audit: all 20 gitlinks against .gitmodules and registry §6.
+2. Every build happens in a disposable VM with a snapshot — a failed or
+   hostile build never touches the host or the fleet machines.
+3. Boot evidence is the pass bar: a reference counts as "builds" when its
+   image boots to its own shell/test harness in the VM, not when its
+   compile merely exits zero. Zircon remains documented-only (no verified
+   mirror) and is not built.
+
+**Standing constraints on any future build:** the pinned references are
+read-only inputs — never edit inside a submodule; all combined code lands in
+this repo's own tree. Licences are load-bearing: record provenance per
+component before absorbing anything. Any failure stops and is reported;
+nothing is claimed built on the strength of a command merely having run —
+verification output is the evidence.
