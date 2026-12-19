@@ -99,3 +99,14 @@ layers/btk, layers/blang, layers/bobwm.
   `layers/bobtk` and pointed at robertpelloni/bobtk's current HEAD (the
   Dec 18 merge + rename), `layers/bobwm` and `layers/blang` advanced to
   their current HEADs.
+
+## Dec 19, 2026 — OS-line extension (Robert's word)
+
+Six more OS-line references join the set: **Fuchsia** (the OS itself,
+Zircon's parent project — pinned at the canonical googlesource repo),
+**GNU Hurd** with **GNU Mach** and **GNU MIG** (Savannah), the
+**Unix History Repo** (the TUHS-derived unified history of historic
+Unix), and **Darwin's xnu** (Apple's official open-source distribution).
+Already present and unchanged: Linux, illumos (the living OpenSolaris
+descendant), ReactOS (the open NT-architecture reference — the only NT
+line admitted here; no leaked Microsoft sources, ever), and seL4.

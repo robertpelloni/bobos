@@ -61,3 +61,21 @@
 [submodule "refs/zircon"]
 	path = refs/zircon
 	url = https://github.com/Carthigan-Open-Source/fuchsia-zircon-kernel.git
+[submodule "refs/fuchsia"]
+	path = refs/fuchsia
+	url = https://fuchsia.googlesource.com/fuchsia
+[submodule "refs/hurd"]
+	path = refs/hurd
+	url = https://https.git.savannah.gnu.org/git/hurd/hurd.git
+[submodule "refs/gnumach"]
+	path = refs/gnumach
+	url = https://https.git.savannah.gnu.org/git/hurd/gnumach.git
+[submodule "refs/mig"]
+	path = refs/mig
+	url = https://https.git.savannah.gnu.org/git/hurd/mig.git
+[submodule "refs/unix-history-repo"]
+	path = refs/unix-history-repo
+	url = https://github.com/dspinellis/unix-history-repo.git
+[submodule "refs/darwin-xnu"]
+	path = refs/darwin-xnu
+	url = https://github.com/apple-oss-distributions/xnu.git
