@@ -75,3 +75,17 @@ refs/reactos, refs/wayland, refs/haiku, refs/freebsd, refs/netbsd,
 refs/illumos, refs/plan9, refs/9front, refs/minix, refs/serenityos,
 refs/sel4, refs/qubes-core-admin, refs/genode, refs/redox, refs/openbsd,
 layers/btk, layers/blang, layers/bobwm.
+
+## Dec 18, 2026 — Zircon pinned; layers bumped
+
+- **Zircon located and pinned** (Robert's ruling, Dec 18): the standalone
+  fuchsia.googlesource.com/zircon repository declares itself obsolete — its
+  README states the source moved into Fuchsia's main repository. The live
+  Zircon source is the `zircon/` tree of the Fuchsia monorepo, pinned here as
+  `refs/zircon` (fuchsia.googlesource.com/fuchsia @ `d5fd1455`, main HEAD
+  verified by ls-remote at pin time). A gitlink pins a repo + commit, not a
+  subdirectory; the pinned subject is the `zircon/` subtree.
+- **Layers bumped** in the same pass: `layers/btk` renamed to
+  `layers/bobtk` and pointed at robertpelloni/bobtk's current HEAD (the
+  Dec 18 merge + rename), `layers/bobwm` and `layers/blang` advanced to
+  their current HEADs.

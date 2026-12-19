@@ -4,9 +4,9 @@
 [submodule "refs/explorerexedecompiled"]
 	path = refs/explorerexedecompiled
 	url = https://github.com/candlestixxx/explorerexedecompiled.git
-[submodule "layers/btk"]
-	path = layers/btk
-	url = https://github.com/robertpelloni/btk.git
+[submodule "layers/bobtk"]
+	path = layers/bobtk
+	url = https://github.com/robertpelloni/bobtk.git
 [submodule "layers/blang"]
 	path = layers/blang
 	url = https://github.com/robertpelloni/blang.git
@@ -58,3 +58,6 @@
 [submodule "refs/openbsd"]
 	path = refs/openbsd
 	url = https://github.com/openbsd/src.git
+[submodule "refs/zircon"]
+	path = refs/zircon
+	url = https://fuchsia.googlesource.com/fuchsia
