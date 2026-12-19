@@ -85,6 +85,16 @@ layers/btk, layers/blang, layers/bobwm.
   `refs/zircon` (fuchsia.googlesource.com/fuchsia @ `d5fd1455`, main HEAD
   verified by ls-remote at pin time). A gitlink pins a repo + commit, not a
   subdirectory; the pinned subject is the `zircon/` subtree.
+  **SUPERSEDED later on Dec 18 by Robert's refinement ruling — pin a GitHub
+  mirror, not canonical googlesource:** `refs/zircon` now points at the
+  GitHub mirror Carthigan-Open-Source/fuchsia-zircon-kernel @ `0346684e`
+  (unofficial daily mirror of Zircon with docs and history; pushed the same
+  day; its tree carries the `zircon/` directory; HEAD verified by ls-remote
+  and API read-back at pin time). The googlesource pin above is retained in
+  this record as superseded-by-ruling, not silently replaced. (The other
+  GitHub candidate, Carthigan-Open-Source/fuchsia-zircon — a mirror of the
+  obsolete standalone repo — was not chosen: its mirror-branch HEAD carries
+  no source tree.)
 - **Layers bumped** in the same pass: `layers/btk` renamed to
   `layers/bobtk` and pointed at robertpelloni/bobtk's current HEAD (the
   Dec 18 merge + rename), `layers/bobwm` and `layers/blang` advanced to

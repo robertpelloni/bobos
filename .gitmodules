@@ -60,4 +60,4 @@
 	url = https://github.com/openbsd/src.git
 [submodule "refs/zircon"]
 	path = refs/zircon
-	url = https://fuchsia.googlesource.com/fuchsia
+	url = https://github.com/Carthigan-Open-Source/fuchsia-zircon-kernel.git
