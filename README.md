@@ -7,6 +7,7 @@
 Layer 4 of BDK, built strictly on the layers below: shell = bobwm (layer 3), toolkit = bobtk (layer 1), systems language = blang (layer 2). The bobfilez OmniShell lineage is this layer's in-house ancestor.
 
 Its reference set covers the OS lines Robert named: Linux, the Fuchsia/Zircon line, GNU Hurd (hurd/gnumach/mig), the historic Unix line (unix-history-repo), Darwin/xnu, illumos (the Solaris line), ReactOS (the NT line), and seL4. Qubes is a representative pin only (qubes-core-admin); a fuller Qubes set awaits Robert's ruling.
+
 **Build state: PARKED by Robert's standing ruling.** The BDK build is parked — the structure below is intact and held for the build when Robert authorizes it. Parked is not abandoned, and nothing in this repository is under active development.
 
 **Program:** BDK (Bob Development Kit), United Beats Technology Company (United Beats LLC). Layer record: the BDK split registry, held by the BDK hub lane.
